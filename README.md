@@ -58,11 +58,9 @@ importação no sistema Nasajon, eliminando digitação manual repetitiva.
 ## 📊 GitHub em números
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Jhonnythr&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jhonnythr&layout=compact&langs_count=7&theme=tokyonight"/>
 </div>
 
-## 👾 Contribuições estilo arcade
 
 <!-- pacman -->
 <picture>
